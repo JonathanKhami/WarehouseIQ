@@ -1,0 +1,59 @@
+# ---- Unity generated folders (inside Unity_Project) ----
+Unity_Project/[Ll]ibrary/
+Unity_Project/[Tt]emp/
+Unity_Project/[Oo]bj/
+Unity_Project/[Bb]uild/
+Unity_Project/[Bb]uilds/
+Unity_Project/[Ll]ogs/
+Unity_Project/[Uu]ser[Ss]ettings/
+Unity_Project/[Mm]emoryCaptures/
+Unity_Project/[Rr]ecordings/
+Unity_Project/Automation/
+Unity_Project/Assets/Plugins/Editor/JetBrains*
+
+# IDE and solution files Unity regenerates
+Unity_Project/.vs/
+Unity_Project/.idea/
+Unity_Project/.vscode/
+Unity_Project/*.csproj
+Unity_Project/*.unityproj
+Unity_Project/*.sln
+Unity_Project/*.suo
+Unity_Project/*.user
+Unity_Project/*.userprefs
+Unity_Project/*.pidb
+Unity_Project/*.booproj
+Unity_Project/*.svd
+Unity_Project/*.pdb
+Unity_Project/*.mdb
+Unity_Project/*.opendb
+Unity_Project/*.VC.db
+Unity_Project/*.pidb.meta
+Unity_Project/*.pdb.meta
+Unity_Project/*.mdb.meta
+
+# Crash and build artifacts
+sysinfo.txt
+crashlytics-buildconfig.properties
+*.apk
+*.aab
+*.unitypackage
+
+# Large binary builds are distributed separately (GitHub Releases / itch.io)
+Playable_Build/macOS/
+Playable_Build/WebGL/
+Playable_Build/Windows/
+Submission/*.zip
+
+# Raw automated capture output (curated copies live in Screenshots/)
+Screenshots/raw_capture/
+
+# Local tooling scratch
+.devtmp/
+Tools/**/bin/
+Tools/**/obj/
+*.exe.runtimeconfig.json
+
+# OS files
+.DS_Store
+Thumbs.db

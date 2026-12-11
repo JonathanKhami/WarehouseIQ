@@ -1,0 +1,8 @@
+PLAYMODE TEST RESULTS  (2026-12-10 22:58:17, Unity 6000.6.0f1)
+Passed: 5  Failed: 0  Skipped: 0  Inconclusive: 0  Duration: 8.03 s
+
+PASS  WarehouseIQ.Tests.PlayMode.GameplayPlayModeTests.PauseStopsTimeAndResumeContinues  (1771 ms)
+PASS  WarehouseIQ.Tests.PlayMode.GameplayPlayModeTests.PlayerControlsAffectTheSimulation  (196 ms)
+PASS  WarehouseIQ.Tests.PlayMode.GameplayPlayModeTests.RestartCreatesAFreshShift  (1238 ms)
+PASS  WarehouseIQ.Tests.PlayMode.GameplayPlayModeTests.RobotsMoveAndDeliverPackagesInTheScene  (4579 ms)
+PASS  WarehouseIQ.Tests.PlayMode.GameplayPlayModeTests.ShiftEndShowsResultsAndSavesProfile  (228 ms)

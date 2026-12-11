@@ -1,0 +1,7 @@
+difficulty,strategy,trials,mean_orders_completed,sd_orders_completed,mean_on_time_rate_pct,mean_avg_delivery_s,mean_cells_travelled,mean_utilization_pct,mean_overdue_or_late,mean_throughput_per_min,mean_score,win_rate_pct
+Easy,FirstInFirstOut,30,43,6.8,98.25,30.58,2075.23,52.19,7.17,7.17,5308.3,90
+Easy,PriorityDistance,30,43.67,8.51,99.48,27.07,2042.37,48.87,6,7.28,5475.17,93.33
+Normal,FirstInFirstOut,30,54.47,7.51,90.82,42.51,2419.73,67.61,27.5,9.08,6127.93,50
+Normal,PriorityDistance,30,57.7,8.17,92.46,37.56,2395,65.47,23.67,9.62,6915.73,70
+Hard,FirstInFirstOut,30,47.9,4.41,58.67,66.73,2109.47,70.44,68.5,7.98,3442.23,10
+Hard,PriorityDistance,30,51.03,5.78,77.66,45.95,2063.8,70,57.03,8.51,4999.53,30

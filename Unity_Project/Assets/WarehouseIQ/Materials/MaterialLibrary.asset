@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9107cdc172cbe425488bdf2cbff48dfc, type: 3}
+  m_Name: MaterialLibrary
+  m_EditorClassIdentifier: WarehouseIQ.Runtime::WarehouseIQ.Runtime.MaterialLibrary
+  floor: {fileID: 2100000, guid: 76f4658a0a0fc4631bcdbdcc12b7b3cd, type: 2}
+  floorMarkingYellow: {fileID: 2100000, guid: 63c64dd524e164a5d86a8885ff8104fa, type: 2}
+  floorMarkingWhite: {fileID: 2100000, guid: 25f833c5b74b04e4398e7204b09d6a7b, type: 2}
+  wall: {fileID: 2100000, guid: 92cd2b11ea59d466096f6aa261f86dc4, type: 2}
+  shelfFrame: {fileID: 2100000, guid: 92a188b27f8944fedafa90ff316744b4, type: 2}
+  shelfBoard: {fileID: 2100000, guid: 0440f21cd768b4280b51b78b69577090, type: 2}
+  package: {fileID: 2100000, guid: 50dfb60e06039483abf31073c0e59fe5, type: 2}
+  packageTape: {fileID: 2100000, guid: bda6ba17845c346e1afc2ab6ed62d0c0, type: 2}
+  chargerPad: {fileID: 2100000, guid: bb83cddaa21cd470384a67019cf2ec27, type: 2}
+  chargerPost: {fileID: 2100000, guid: f7bc4e484daa846338e6e149912798a9, type: 2}
+  chargerLight: {fileID: 2100000, guid: 1e54cfd32a47445b4b93b6b06598adf7, type: 2}
+  dockPad: {fileID: 2100000, guid: ff14a13f309574e8bb9a83fef97500b5, type: 2}
+  dockStripeDark: {fileID: 2100000, guid: a087d75e71f6d4096ba239f8559deebb, type: 2}
+  conveyor: {fileID: 2100000, guid: 7f7e4a0abcbc14662afc72f5d6aede30, type: 2}
+  pillar: {fileID: 2100000, guid: 132ba843ab5914f24a15cbb6f0ddb0d8, type: 2}
+  barrier: {fileID: 2100000, guid: f762259bfb6aa4ad4bc7ac0423777deb, type: 2}
+  robotBody: {fileID: 2100000, guid: 7bb97515d96564812933ca2a57967773, type: 2}
+  robotDark: {fileID: 2100000, guid: e149e253dc7484bf3a4e5edfd5940385, type: 2}
+  robotAccent: {fileID: 2100000, guid: 2240d5e2fea5941baa8c52c7abcd2aed, type: 2}
+  statusLight: {fileID: 2100000, guid: d53b742f888c943e8b4c781b4ecd198a, type: 2}
+  batteryBack: {fileID: 2100000, guid: 29ae45e96d9984f26ab6edb983f39c02, type: 2}
+  batteryFill: {fileID: 2100000, guid: 5fdf7f40531934eed852a4ef9255a6c8, type: 2}
+  selectionRing: {fileID: 2100000, guid: 3e4d786e0ca544d808729bb3696d49e3, type: 2}
+  pathLine: {fileID: 2100000, guid: f41371ad6925b4d57a153e6de251a24c, type: 2}
+  cursorValid: {fileID: 2100000, guid: 712d4f841a0a044c1ace8a94f739d5bc, type: 2}
+  cursorInvalid: {fileID: 2100000, guid: 3d95f994483f541078acbaedf8b3b197, type: 2}

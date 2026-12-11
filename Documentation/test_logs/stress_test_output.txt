@@ -1,0 +1,6 @@
+Shifts simulated:            240
+Simulation steps checked:    864000
+Same-cell collisions:        0
+Robots inside obstacles:     0
+Longest continuous wait:     14.7 s  [Easy/PriorityDistance/seed 36 AMR-01 at t=157s (Waiting for AMR-05)]
+STRESS TEST: PASS

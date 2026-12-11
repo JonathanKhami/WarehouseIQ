@@ -1,0 +1,7 @@
+Difficulty Strategy            Done  OnTime%  AvgDel   Cells  Util% Late+Miss  Thru/m   Score  Win%
+Easy     FirstInFirstOut     43.0     98.2    30.6    2075   52.2       7.2    7.17    5308    90
+Easy     PriorityDistance    43.7     99.5    27.1    2042   48.9       6.0    7.28    5475    93
+Normal   FirstInFirstOut     54.5     90.8    42.5    2420   67.6      27.5    9.08    6128    50
+Normal   PriorityDistance    57.7     92.5    37.6    2395   65.5      23.7    9.62    6916    70
+Hard     FirstInFirstOut     47.9     58.7    66.7    2109   70.4      68.5    7.98    3442    10
+Hard     PriorityDistance    51.0     77.7    46.0    2064   70.0      57.0    8.51    5000    30

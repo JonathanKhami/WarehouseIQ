@@ -1,0 +1,22 @@
+# Runs the simulation-core unit tests and the multi-robot stress test on every push.
+# Needs no secrets: it uses plain .NET (no Unity license), because the core has no Unity dependency.
+name: Core tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Unit tests (edit-mode tests on .NET)
+        run: dotnet run --project Tools/TestShim/CoreTests.csproj
+      - name: Multi-robot stress test (collisions and deadlocks)
+        run: dotnet run --project Tools/HeadlessRunner/HeadlessRunner.csproj -- stress 10
+      - name: Strategy benchmark smoke run
+        run: dotnet run --project Tools/HeadlessRunner/HeadlessRunner.csproj -- benchmark 3 /tmp/benchmark

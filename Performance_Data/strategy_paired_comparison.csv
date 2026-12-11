@@ -1,0 +1,16 @@
+difficulty,metric,mean_priority_minus_fifo,seeds_priority_better,seeds_tied,seeds_fifo_better
+Easy,orders_completed,0.67,13,7,10
+Easy,avg_delivery_s,-3.50,20,0,10
+Easy,cells_travelled,-32.87,18,0,12
+Easy,overdue_or_late,-1.17,13,6,11
+Easy,final_score,166.87,14,0,16
+Normal,orders_completed,3.23,23,3,4
+Normal,avg_delivery_s,-4.95,24,0,6
+Normal,cells_travelled,-24.73,19,0,11
+Normal,overdue_or_late,-3.83,21,2,7
+Normal,final_score,787.80,25,0,5
+Hard,orders_completed,3.13,18,3,9
+Hard,avg_delivery_s,-20.78,30,0,0
+Hard,cells_travelled,-45.67,22,0,8
+Hard,overdue_or_late,-11.47,26,0,4
+Hard,final_score,1557.30,26,0,4
